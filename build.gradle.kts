@@ -11,30 +11,22 @@ plugins {
 private val env = System.getenv()
 group = "com.viaversion.fabric"
 description = "Client-side and server-side ViaVersion implementation for Fabric"
-version = "0.4.21+" + getRunNumber() + "-" + getBranch()
-
-fun getRunNumber() = env["GITHUB_RUN_NUMBER"] ?: "unknown"
-
-fun getBranch(): String {
-    val branch = env["GITHUB_REF"] ?: grgit.branch.current().name ?: "unknown"
-    return branch.substringAfterLast("/")
-}
+version = "0.4.21+forked.20260426"
 
 allprojects {
-    apply(plugin = "java")
-    apply(plugin = "maven-publish")
-    apply(plugin = "fabric-loom")
+    plugins.apply("java")
+    plugins.apply("maven-publish")
+    plugins.apply("fabric-loom")
 
     java {
         toolchain {
             languageVersion.set(JavaLanguageVersion.of(21))
-            vendor.set(JvmVendorSpec.ADOPTIUM)
         }
         withSourcesJar()
     }
 
     tasks.withType<JavaCompile>().configureEach {
-        options.release.set(8)
+        options.release.set(17)
     }
     tasks.withType<JavaExec>().configureEach {
         javaLauncher.set(javaToolchains.launcherFor(java.toolchain))
@@ -120,7 +112,7 @@ jvmdg.dg(includeJ8) {
 
 dependencies {
     // dummy version
-    minecraft("com.mojang:minecraft:1.14.4")
+    minecraft("com.mojang:minecraft:1.20.1")
     mappings(loom.officialMojangMappings())
 
     includeJ8("com.viaversion:viaversion:${rootProject.extra["viaver_version"]}")
@@ -144,14 +136,14 @@ tasks {
     }
 }
 
-val mcReleases = rootProject.extra["publish_mc_versions"].toString().split(",")
+/*val mcReleases = rootProject.extra["publish_mc_versions"].toString().split(",")
     .map { it.trim() }
 
 publishMods {
     file = tasks.remapJar.get().archiveFile
     changelog = "A changelog can be found at https://github.com/ViaVersion/ViaFabric/commits"
     version = rootProject.version.toString()
-    displayName = "[${getBranch()}] ViaFabric ${version.get()}"
+    displayName = "ViaFabric ${version.get()}"
     modLoaders.add("fabric")
     dryRun = providers.environmentVariable("CURSEFORGE_TOKEN").getOrNull() == null
 
@@ -177,6 +169,6 @@ publishMods {
         requires("fabric-api")
         embeds("viaversion")
     }
-}
+}*/
 
 defaultTasks("clean", "build")

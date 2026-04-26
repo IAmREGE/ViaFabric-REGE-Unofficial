@@ -1,6 +1,11 @@
-# ViaFabric
+# ViaFabric (REGE Unofficial Port)
 
-[![ViaVersion Discord](https://img.shields.io/badge/chat-on%20discord-blue.svg)](https://viaversion.com/discord)
+**This is an unofficial fork of
+[ViaFabric](https://github.com/ViaVersion/ViaFabric), which provides
+(maybe temporarily) MC 1.19.2, 1.20.1, 1.20.4, 1.21.1 support.**
+
+[![ViaVersion Discord](https://img.shields.io/badge/chat-on%20discord-blue.svg)](https://viaversion.com/discord)  
+To download offical versions:
 [![CurseForge Downloads](http://cf.way2muchnoise.eu/full_viafabric_downloads.svg)](https://www.curseforge.com/minecraft/mc-mods/viafabric)
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/ViaFabric?label=Modrinth&logo=Modrinth&style=flat-square)](https://viaversion.com/fabric)
 [![CurseForge Versions](http://cf.way2muchnoise.eu/versions/viafabric.svg)](https://www.curseforge.com/minecraft/mc-mods/viafabric)
@@ -17,16 +22,9 @@ ViaFabric and ViaFabricPlus.
 
 This mod can be installed on:
 
-- Minecraft 26.x+ versions
-- 1.14.4 – 1.21.11
-- 1.8.9 / 1.12.2 
+- Minecraft 1.20.4 (current supported)
+- Minecraft 1.19.2, 1.20.1, 1.21.1 (planned supported)
   using the Fabric Loader.
-
-For each year, there is a versioned branch named after that year (for example, `ver/26.x`). Each yearly branch contains all `26.x` releases published during that year.
-
-Additional version branches
-- `ver/1.14-1.21` supports 1.14.4, 1.15.2, 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.6, 1.21.11
-- `ver/1.8-1.12` supports 1.8.9 and 1.12.2
 
 ## Anti cheat integration
 
@@ -41,7 +39,6 @@ the [Server and Player Details Protocol wiki](https://github.com/ViaVersion/ViaV
 | Dependency                                    | Download                                     |
 |-----------------------------------------------|----------------------------------------------|
 | (Bundled) ViaVersion                          | https://viaversion.com/                      |
-| (Bundled) Cotton Client Commands (MC 1.14-15) | https://jitpack.io/#TinfoilMC/ClientCommands |
 | Fabric API                                    | https://modrinth.com/mod/fabric-api          |
 
 Note: ViaVersion is designed for Vanilla Minecraft servers. It probably will not work with modded registry entries or
@@ -71,16 +68,18 @@ registry synchronization (fabric-registry-sync mod).
 
 - Client-side:
 
-|                       | 1.8.x | 1.9.x | 1.10-1.20.x | 1.21.x |
-|-----------------------|-------|-------|-------------|--------|
-| 1.14.4-1.20.6 clients | ✓     | ✓     | ✓           | ⟲      | ⟲   ⟲ | ⟲ | ⟲ | ⟲ | ⟲ |
-| 1.21.11 client        | ✓     | ✓     | ✓           | ✓      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+|                       | 1.19.2 | 1.20.1 | 1.20.4 | 1.21.1 |
+|-----------------------|--------|--------|--------|--------|
+| 1.14.4-1.19.1 clients | ⟲      | ⟲      | ⟲      | ⟲      |
+| 1.19.2-1.19.4 clients | ✓      | ⟲      | ⟲      | ⟲      |
+| 1.20-1.20.3 clients   | ✓      | ✓      | ⟲      | ⟲      |
+| 1.20.4-1.20.6 clients | ✓      | ✓      | ✓      | ⟲      |
+| 1.21-26.1.2 clients   | ✓      | ✓      | ✓      | ✓      |
 
 ✓ = [ViaVersion](https://viaversion.com) ⟲ = [ViaBackwards](https://viaversion.com/backwards) ⏪
 = [ViaRewind](https://viaversion.com/rewind)
 
-*Note: 1.7.x is not supported in ViaFabric - 1.9.x, 1.10.x, 1.11.x, and 1.13.x may cause problems when visiting such
-servers in client-side mode.*
+*Note: 1.20 servers may try 1.20.1; 1.20.3 servers may try 1.20.4.*
 
 ### Can ViaVersion, ViaBackwards and ViaRewind support snapshots?:
 
