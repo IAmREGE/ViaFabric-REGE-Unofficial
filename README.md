@@ -22,8 +22,8 @@ ViaFabric and ViaFabricPlus.
 
 This mod can be installed on:
 
-- Minecraft 1.20.4 (current supported)
-- Minecraft 1.19.2, 1.20.1, 1.21.1 (planned supported)
+- Minecraft 1.20.1, 1.20.4 (current supported)
+- Minecraft 1.19.2, 1.21.1 (planned supported)
   using the Fabric Loader.
 
 ## Anti cheat integration

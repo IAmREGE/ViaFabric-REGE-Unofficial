@@ -48,13 +48,13 @@
   ],
   "entrypoints": {
     "main": [
-      "com.viaversion.fabric.mc1206.ViaFabric"
+      "com.viaversion.fabric.mc1201.ViaFabric"
     ],
     "client": [
-      "com.viaversion.fabric.mc1206.ViaFabricClient"
+      "com.viaversion.fabric.mc1201.ViaFabricClient"
     ],
     "modmenu": [
-      "com.viaversion.fabric.mc1206.gui.ModMenuConfig"
+      "com.viaversion.fabric.mc1201.gui.ModMenuConfig"
     ]
   },
   "depends": {
