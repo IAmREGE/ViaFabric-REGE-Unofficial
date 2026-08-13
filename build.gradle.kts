@@ -11,7 +11,7 @@ plugins {
 private val env = System.getenv()
 group = "com.viaversion.fabric"
 description = "Client-side and server-side ViaVersion implementation for Fabric"
-version = "0.4.21+forked.20260426"
+version = "0.4.21+forked.20260813"
 
 allprojects {
     plugins.apply("java")
